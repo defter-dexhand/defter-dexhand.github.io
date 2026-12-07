@@ -10,9 +10,16 @@
     video.pause();
   };
   const maybePlay = (video, state) => {
-    if (state.visible && !document.hidden && !state.userPaused && !state.loading) {
+    if (state.visible && !video.closest('[hidden]') && !document.hidden && !state.userPaused && !state.loading) {
       video.play().catch(() => {});
     }
+  };
+  const updateVisibility = (video, state, visible) => {
+    state.visible = visible && !video.closest('[hidden]');
+    if (state.visible) {
+      if (video.dataset.src && !video.hasAttribute('src')) video.src = video.dataset.src;
+      maybePlay(video, state);
+    } else pauseAutomatically(video, state);
   };
   document.querySelectorAll('video:not([data-scroll-managed])').forEach(video => {
     video.muted = true;
@@ -26,12 +33,19 @@
       state.userPaused = false;
     });
     new IntersectionObserver(entries => {
-      state.visible = entries[0].isIntersecting;
-      if (state.visible) {
-        if (video.dataset.src && !video.hasAttribute('src')) video.src = video.dataset.src;
-        maybePlay(video, state);
-      } else pauseAutomatically(video, state);
+      updateVisibility(video, state, entries[0].isIntersecting);
     }, { threshold: 0.15 }).observe(video);
+  });
+  document.addEventListener('demo-panel-change', event => {
+    event.detail?.querySelectorAll('video').forEach(video => {
+      const state = states.get(video);
+      if (!state) return;
+      const rect = video.getBoundingClientRect();
+      const width = Math.max(0, Math.min(rect.right, innerWidth) - Math.max(rect.left, 0));
+      const height = Math.max(0, Math.min(rect.bottom, innerHeight) - Math.max(rect.top, 0));
+      const visible = rect.width > 0 && rect.height > 0 && width * height / (rect.width * rect.height) >= 0.15;
+      updateVisibility(video, state, visible);
+    });
   });
   document.querySelectorAll('.demo-card').forEach(card => {
     const video = card.querySelector('video');

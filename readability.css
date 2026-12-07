@@ -212,6 +212,23 @@ dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
 .simulation-condition .video-pair video { aspect-ratio: 1; object-fit: contain; background: #fff; }
 .simulation-condition .video-pair .card-body { margin: 0; }
 
+/* One fixed-size LEAP video card, selected by failure condition. */
+.leap-showcase-head h4 { margin: 0 0 16px; font-size: var(--reading-size); font-weight: 600; }
+.leap-rollout-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 24px; }
+.leap-rollout-tab { min-width: 0; min-height: 72px; padding: 12px 14px; border: 1px solid #dce2ec; border-radius: 10px; background: #fff; color: #566172; font: 600 1.125rem/1.35 'DM Sans', sans-serif; cursor: pointer; }
+.leap-rollout-tab:hover { background: #f7f9fc; }
+.leap-rollout-tab[aria-selected="true"] { color: #2458d8; background: #edf3ff; border-color: #9eb9f6; }
+.leap-rollout-tab:focus-visible, .leap-rollout-panel:focus-visible { outline: 2px solid #2458d8; outline-offset: 4px; }
+.leap-rollout-panels { width: min(100%, 720px); margin-inline: auto; }
+.leap-rollout-panel[hidden] { display: none !important; }
+.leap-rollout-panel video { aspect-ratio: 1; object-fit: contain; }
+.leap-rollout-panel .card-body { color: #2458d8; font-weight: 700; text-align: center; }
+@media (max-width: 760px) {
+  .leap-rollout-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 18px; }
+  .leap-rollout-tab { min-height: 62px; padding: 10px 12px; font-size: 1rem; }
+  .leap-rollout-tab:last-child { grid-column: 1 / -1; }
+}
+
 /* The three motivation examples follow the three columns of the source slide. */
 .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 30px; align-items: start; }
 .why-panel { min-width: 0; }

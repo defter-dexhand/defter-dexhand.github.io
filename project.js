@@ -66,6 +66,30 @@
   routeHand();
   window.addEventListener('hashchange', routeHand);
 
+  const rolloutGallery = document.querySelector('.leap-showcase');
+  const rolloutTabs = [...document.querySelectorAll('.leap-rollout-tab')];
+  const selectRollout = tab => {
+    rolloutTabs.forEach(item => {
+      const selected = item === tab;
+      item.setAttribute('aria-selected', String(selected));
+      item.tabIndex = selected ? 0 : -1;
+      document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+    });
+    document.dispatchEvent(new CustomEvent('demo-panel-change', { detail: rolloutGallery }));
+  };
+  rolloutTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => selectRollout(tab));
+    tab.addEventListener('keydown', event => {
+      const next = event.key === 'ArrowRight' ? (index + 1) % rolloutTabs.length
+        : event.key === 'ArrowLeft' ? (index + rolloutTabs.length - 1) % rolloutTabs.length
+        : event.key === 'Home' ? 0 : event.key === 'End' ? rolloutTabs.length - 1 : null;
+      if (next === null) return;
+      event.preventDefault();
+      selectRollout(rolloutTabs[next]);
+      rolloutTabs[next].focus({ preventScroll: true });
+    });
+  });
+
   const copyCitation = document.querySelector('#copy-bibtex');
   const citationCode = document.querySelector('#bibtex-code');
   const citationStatus = document.querySelector('#bibtex-status');
