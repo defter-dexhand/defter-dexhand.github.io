@@ -221,10 +221,10 @@ dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
 [data-rollout-tabs] > button:hover { background: #f7f9fc; }
 [data-rollout-tabs] > button[aria-selected="true"] { color: #2458d8; background: #edf3ff; border-color: #9eb9f6; }
 [data-rollout-tabs] > button:focus-visible, .leap-rollout-panel:focus-visible, .wuji-rollout-panel:focus-visible { outline: 2px solid #2458d8; outline-offset: 4px; }
-.leap-rollout-panels { width: min(100%, 720px); margin-inline: auto; }
+.leap-rollout-panels { width: 100%; margin-inline: auto; }
 .simulation-hand-panel[hidden], .leap-rollout-panel[hidden], .wuji-rollout-panel[hidden] { display: none !important; }
 .leap-rollout-panel video { aspect-ratio: 1; object-fit: contain; }
-.leap-rollout-panel .card-body { color: #2458d8; font-weight: 700; text-align: center; }
+.leap-rollout-panel .card-body { text-align: center; }
 .wuji-showcase .slide-comparisons, .wuji-rollout-panel { margin: 0; }
 @media (max-width: 760px) {
   .simulation-hand-tabs { gap: 8px; }
