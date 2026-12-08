@@ -40,3 +40,6 @@
 @media (prefers-reduced-motion: reduce) {
   .scroll-opening .intro-stage { scroll-behavior: auto; }
 }
+
+/* Keep the skip link clear of native controls in reduced-motion/fallback mode. */
+.scroll-opening:not(.is-enhanced) .intro-transport { top: 16px; bottom: auto; right: 16px; }

@@ -1,0 +1,88 @@
+{
+  "source_sha256": "cd445514c9665ca4dd6cc3ca1f24e48e3cf4266aee5ddb94fa7f7dfd948890d7",
+  "source_drive_id": "1SG5lnJMbfAmwkeHMdIFQULknuIAffcys",
+  "source_range_seconds": [
+    4.5,
+    20.0
+  ],
+  "speed": 1,
+  "continuous_excerpt": true,
+  "splice": false,
+  "padding": false,
+  "overlaid_text_or_markers": false,
+  "frame_conversion": "30fps source sampled to 24fps without optical-flow interpolation; original timing preserved",
+  "encoding": {
+    "codec": "libx264",
+    "preset": "fast",
+    "crf": 20,
+    "pixel_format": "yuv420p",
+    "keyframe_interval_frames": 6,
+    "scene_cut_keyframes": false,
+    "faststart": true,
+    "audio": false
+  },
+  "source_filename": "20261204_173919_oursa2bs45u21000_L085_t08.mp4",
+  "condition": "LEAP missing index links (L085), trial 8",
+  "variants": [
+    {
+      "name": "lead-desktop",
+      "crop_xywh": [
+        280,
+        40,
+        1536,
+        864
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 24,
+      "frames": 372,
+      "duration_seconds": 15.5,
+      "sha256": "55ac3865f5eaeb47bdb2bbbc1ce5ad7437cfdaf8470ee1fe77415fef75feccce",
+      "poster_sha256": "05f4ebe04981a155b10bac442951caaf5c15b8000e0e0b00587bd6e34a768b1c",
+      "video": "lead-desktop.mp4",
+      "poster": "lead-desktop.jpg"
+    },
+    {
+      "name": "lead-wide",
+      "crop_xywh": [
+        0,
+        50,
+        1920,
+        840
+      ],
+      "size": [
+        1280,
+        560
+      ],
+      "fps": 24,
+      "frames": 372,
+      "duration_seconds": 15.5,
+      "sha256": "ad182a8d5d992ac82ada70a891c23259e4ae7a9b1e7a8e414828ff0f863f7894",
+      "poster_sha256": "f6f394b6afd8d152f95ad12703e2a55c14d1f7906b14f4c41b00bd81add38cf3",
+      "video": "lead-wide.mp4",
+      "poster": "lead-wide.jpg"
+    },
+    {
+      "name": "lead-phone",
+      "crop_xywh": [
+        520,
+        0,
+        1080,
+        1080
+      ],
+      "size": [
+        900,
+        900
+      ],
+      "fps": 24,
+      "frames": 372,
+      "duration_seconds": 15.5,
+      "sha256": "bb22d2eeb77d0623aba42e1fa4575087d513aff0af9f2e5fbffcdf79955cf814",
+      "poster_sha256": "eae3db28a729acd5134d46fa31d782572dc270bfb710206c7dd620bb2407fb96",
+      "video": "lead-phone.mp4",
+      "poster": "lead-phone.jpg"
+    }
+  ]
+}
