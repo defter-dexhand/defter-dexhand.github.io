@@ -1,0 +1,11 @@
+.failure-example-heading { min-height: 112px; padding-bottom: 16px; }
+.failure-example-heading h3 { min-height: 2.5em; margin: 0; font-size: 21px; line-height: 1.25; letter-spacing: -.025em; }
+.failure-examples .failure-example-heading p { margin: 7px 0 0; color: #66707e; font-size: 17px; line-height: 1.45; }
+.failure-example-media { position: relative; overflow: hidden; border-radius: 8px; }
+.failure-hand-label { position: absolute; z-index: 2; top: 10px; left: 12px; padding: 3px 8px; border-radius: 5px; background: #ffffffde; color: #57606e; font-size: 14px; line-height: 1.5; pointer-events: none; }
+.failure-scope-note { margin: -10px 0 30px; padding: 13px 18px; border-radius: 8px; background: #fbf8ef; color: #5b5549; font-size: 18px; line-height: 1.6; }
+@media (max-width: 760px) {
+  .failure-example-heading { min-height: 0; padding-bottom: 14px; }
+  .failure-example-heading h3 { min-height: 0; font-size: 22px; }
+  .failure-scope-note { margin-top: 0; font-size: 17px; }
+}
