@@ -1,0 +1,108 @@
+/* A source-aligned annotation; the recording remains unchanged. */
+.finger-opening-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(24px);
+  transform: scale(1.04);
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.finger-opening-backdrop[data-active="true"] {
+  visibility: visible;
+  opacity: 1;
+}
+.scroll-opening #intro-video { z-index: 1; }
+#finger-bubble-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+}
+#finger-bubble-layer[data-ready="true"] {
+  visibility: visible;
+  opacity: var(--finger-opacity, 0);
+}
+#finger-bubble-layer .finger-cartoon {
+  position: absolute;
+  display: block;
+  max-width: none;
+  overflow: visible;
+  pointer-events: none;
+}
+/* Keep the native player controls legible in the reduced-motion fallback. */
+#intro-video[controls] ~ #finger-bubble-layer .finger-cartoon {
+  visibility: hidden;
+}
+#finger-bubble-layer .finger-body,
+#finger-bubble-layer .finger-fill {
+  fill: #fff0bd;
+  stroke: #bba2d6;
+  stroke-width: 1.4;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+#finger-bubble-layer .finger-face {
+  fill: #88719d;
+  stroke: #88719d;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#finger-bubble-layer .finger-speech {
+  position: absolute;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 10px 14px;
+  border: 2px solid #c9b4e1;
+  border-radius: 16px;
+  background: #fffaf0;
+  color: #7c629f;
+  box-shadow: 0 3px 11px #4c3c661a;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-align: left;
+  white-space: nowrap;
+  pointer-events: none;
+}
+#finger-bubble-layer .finger-speech::before,
+#finger-bubble-layer .finger-speech::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+#finger-bubble-layer .finger-speech::before {
+  left: -12px;
+  top: var(--finger-tail-top, 34px);
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+  border-right: 12px solid #c9b4e1;
+}
+#finger-bubble-layer .finger-speech::after {
+  left: -9px;
+  top: calc(var(--finger-tail-top, 34px) + 2px);
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-right: 10px solid #fffaf0;
+}
+@media (max-width: 760px), (max-aspect-ratio: 1 / 1) {
+  #finger-bubble-layer .finger-speech {
+    padding: 8px 11px;
+    border-radius: 13px;
+    font-size: 16px;
+  }
+}

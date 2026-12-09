@@ -1,0 +1,161 @@
+{
+  "source_filename": "20261204_173919_oursa2bs45u21000_L085_t08.mp4",
+  "source_drive_id": "1SG5lnJMbfAmwkeHMdIFQULknuIAffcys",
+  "source_range_seconds": [
+    4.5,
+    20.0
+  ],
+  "duration_seconds": 15.5,
+  "fps": 24,
+  "frames": 372,
+  "speed": 1,
+  "continuous": true,
+  "media_pixels_unchanged_from_reviewed_full_frame_export": true,
+  "crop_xywh": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "output_size": [
+    1280,
+    720
+  ],
+  "phone_variant": "../hero-missing-intro-20261208/lead-phone.mp4",
+  "overlay": {
+    "type": "decorative SVG and HTML above the video; original media unchanged",
+    "text": "Oops\u2026 missing a finger!",
+    "color": "pastel cream yellow with lavender outline",
+    "source_polygon": [
+      [
+        711,
+        952
+      ],
+      [
+        714,
+        951
+      ],
+      [
+        717,
+        966
+      ],
+      [
+        720,
+        965
+      ],
+      [
+        755,
+        956
+      ],
+      [
+        757,
+        953
+      ],
+      [
+        754,
+        942
+      ],
+      [
+        754,
+        940
+      ],
+      [
+        757,
+        939
+      ],
+      [
+        760,
+        943
+      ],
+      [
+        762,
+        960
+      ],
+      [
+        764,
+        977
+      ],
+      [
+        767,
+        983
+      ],
+      [
+        771,
+        1002
+      ],
+      [
+        773,
+        1019
+      ],
+      [
+        770,
+        1024
+      ],
+      [
+        772,
+        1039
+      ],
+      [
+        774,
+        1054
+      ],
+      [
+        770,
+        1060
+      ],
+      [
+        764,
+        1066
+      ],
+      [
+        755,
+        1070
+      ],
+      [
+        746,
+        1070
+      ],
+      [
+        740,
+        1067
+      ],
+      [
+        736,
+        1063
+      ],
+      [
+        731,
+        1036
+      ],
+      [
+        724,
+        1033
+      ],
+      [
+        720,
+        1017
+      ],
+      [
+        716,
+        990
+      ],
+      [
+        713,
+        973
+      ]
+    ],
+    "opacity_timing_seconds": {
+      "hold_until": 0.25,
+      "hidden_from": 0.75
+    },
+    "object_position_timing_seconds": {
+      "transition_start": 0.25,
+      "transition_end": 1.5
+    },
+    "coordinate_mapping": "original video frame to current crop and viewport",
+    "scroll_synchronized": true,
+    "ultrawide": "initial full frame with blurred poster behind; scroll reframes to full screen"
+  },
+  "mp4_sha256": "3bdabc5644b06079b09df7746243cf3d6a8a63746c6176b3080ed53e5cbdaaa5",
+  "jpg_sha256": "b2ea06e83a04175c580abc732c4245be08432b9d8ad15c29d8fc6a62b0e954f3"
+}
